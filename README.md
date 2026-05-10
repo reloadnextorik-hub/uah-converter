@@ -11,13 +11,6 @@ Firefox extension that automatically converts any currency to Ukrainian hryvnia 
 - Recognizes symbols (`$`, `€`, `£`, `¥`) and ISO codes (`155 USD`, `EUR 50`)
 - Clean dark popup, disappears automatically
 
-## Installation
-
-1. Clone or download this repo
-2. Go to `about:debugging` → **This Firefox** → **Load Temporary Add-on**
-3. Select `manifest.json`
-
-For permanent install — upload the zip to [Mozilla Add-ons Developer Hub](https://addons.mozilla.org/developers/) and get a signed `.xpi`.
 
 ## License
 
