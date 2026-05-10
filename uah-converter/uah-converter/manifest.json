@@ -1,0 +1,34 @@
+{
+  "manifest_version": 2,
+  "name": "UAH Converter",
+  "version": "1.0",
+  "description": "Конвертирует любую валюту в гривны по курсу НБУ. Выдели цену → Alt+C",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "tabs",
+    "https://bank.gov.ua/*"
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["popup.css"]
+    }
+  ],
+  "commands": {
+    "convert-currency": {
+      "suggested_key": {
+        "default": "Alt+C"
+      },
+      "description": "Конвертировать выделенную валюту в UAH"
+    }
+  },
+  "icons": {
+    "48": "icons/icon48.png",
+    "96": "icons/icon96.png"
+  }
+}

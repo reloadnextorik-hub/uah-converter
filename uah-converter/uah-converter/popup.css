@@ -1,0 +1,69 @@
+/* UAH Converter — popup.css */
+
+#uah-converter-popup {
+  position: absolute;
+  z-index: 2147483647;
+  min-width: 220px;
+  max-width: 300px;
+  background: #1a1a2e;
+  color: #e8eaf6;
+  border-radius: 12px;
+  padding: 14px 18px;
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.45),
+    0 0 0 1px rgba(255, 255, 255, 0.08);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+  pointer-events: auto;
+  animation: uah-pop 0.18s cubic-bezier(0.34, 1.56, 0.64, 1);
+  backdrop-filter: blur(12px);
+}
+
+@keyframes uah-pop {
+  from { opacity: 0; transform: scale(0.88) translateY(6px); }
+  to   { opacity: 1; transform: scale(1)    translateY(0); }
+}
+
+#uah-converter-popup .uah-flag {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+#uah-converter-popup .uah-result {
+  margin-bottom: 4px;
+}
+
+#uah-converter-popup .uah-amount {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ffd700;
+  letter-spacing: -0.5px;
+}
+
+#uah-converter-popup .uah-detail {
+  color: #b0bec5;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+#uah-converter-popup .uah-footer {
+  color: #546e7a;
+  font-size: 11px;
+  margin-top: 8px;
+  border-top: 1px solid rgba(255,255,255,0.07);
+  padding-top: 7px;
+}
+
+#uah-converter-popup .uah-header {
+  font-size: 15px;
+  font-weight: 600;
+  color: #e8eaf6;
+}
+
+#uah-converter-popup .uah-sub {
+  font-size: 12px;
+  color: #78909c;
+  margin-top: 4px;
+  font-style: italic;
+}
